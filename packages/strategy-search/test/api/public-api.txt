@@ -16,6 +16,7 @@ type EvolveStop: build/evolve.d.ts#EvolveStop
 type FrontEntry: build/sweep.d.ts#FrontEntry
 GOALS: build/pareto.d.ts#GOALS
 type Goal: build/pareto.d.ts#Goal
+type GreedyCost: build/greedy.d.ts#GreedyCost
 type GreedyItem: build/greedy.d.ts#GreedyItem
 type GreedyOptions: build/greedy.d.ts#GreedyOptions
 type GreedyPick: build/greedy.d.ts#GreedyPick
@@ -104,17 +105,20 @@ export declare function evolve(space: StrategySpace, options: EvolveOptions): Ev
 ### build/evolve.d.ts#evolveProblems
 export declare function evolveProblems(options: EvolveOptions): string[];
 
+### build/greedy.d.ts#GreedyCost
+export type GreedyCost = number | Readonly<Record<string, number>>;
+
 ### build/greedy.d.ts#GreedyItem
-export interface GreedyItem {
+export interface GreedyItem<C extends GreedyCost = number> {
   readonly id: string;
-  readonly cost: number;
+  readonly cost: C;
   readonly max?: number;
 }
 
 ### build/greedy.d.ts#GreedyOptions
-export interface GreedyOptions {
-  readonly items: readonly GreedyItem[];
-  readonly budget: number;
+export interface GreedyOptions<C extends GreedyCost = number> {
+  readonly items: readonly GreedyItem<C>[];
+  readonly budget: C;
   readonly value: (selection: Selection) => readonly number[];
   readonly goal?: Goal;
   readonly start?: Selection;
@@ -124,19 +128,19 @@ export interface GreedyOptions {
 }
 
 ### build/greedy.d.ts#GreedyPick
-export interface GreedyPick {
+export interface GreedyPick<C extends GreedyCost = number> {
   readonly id: string;
-  readonly cost: number;
+  readonly cost: C;
   readonly gain: readonly number[];
   readonly value: readonly number[];
 }
 
 ### build/greedy.d.ts#GreedyRun
-export interface GreedyRun {
+export interface GreedyRun<C extends GreedyCost = number> {
   readonly method: "greedy" | "single";
-  readonly picks: readonly GreedyPick[];
+  readonly picks: readonly GreedyPick<C>[];
   readonly selection: Selection;
-  readonly spent: number;
+  readonly spent: C;
   readonly before: readonly number[];
   readonly after: readonly number[];
   readonly stop: GreedyStop;
@@ -150,10 +154,10 @@ export type GreedyStop = "budget" | "units" | "no-gain";
 export type Selection = Readonly<Record<string, number>>;
 
 ### build/greedy.d.ts#greedy
-export declare function greedy(options: GreedyOptions): GreedyRun;
+export declare function greedy<C extends GreedyCost = number>(options: GreedyOptions<C>): GreedyRun<C>;
 
 ### build/greedy.d.ts#greedyProblems
-export declare function greedyProblems(options: GreedyOptions): string[];
+export declare function greedyProblems<C extends GreedyCost = number>(options: GreedyOptions<C>): string[];
 
 ### build/pareto.d.ts#GOALS
 export declare const GOALS: readonly Goal[];

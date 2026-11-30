@@ -267,6 +267,9 @@ importers:
       '@mark1russell7/cue':
         specifier: ^2.0.0
         version: 2.1.5
+      '@mark1russell7/rigor-statistics':
+        specifier: ^0.2.38
+        version: 0.2.38
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.11
@@ -640,6 +643,10 @@ packages:
 
   '@mark1russell7/rigor-statistics@0.2.36':
     resolution: {integrity: sha512-YXASeVRo9zfRhO+kcf1h0XpTK20rGdpN1CsB4Z/vKiC7B8T5j/drorL1EarwW8q452E554ZJvcWbJkB1ZA7gFQ==}
+    engines: {node: '>=22'}
+
+  '@mark1russell7/rigor-statistics@0.2.38':
+    resolution: {integrity: sha512-uBLRXyPAGPf5CrLGWJI0i8KLNALKXl7GJBjZV1cV2ZUCVH6oMBiBIXrfU0KCB8v8gUCDWUIsDP3l7eMLzXBG6g==}
     engines: {node: '>=22'}
 
   '@mark1russell7/site-pages@0.8.10':
@@ -1969,9 +1976,13 @@ snapshots:
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.9
 
+  '@mark1russell7/rigor-statistics@0.2.38':
+    dependencies:
+      '@mark1russell7/rigor-generators': 0.2.9
+
   '@mark1russell7/site-pages@0.8.10':
     dependencies:
-      '@mark1russell7/rigor-statistics': 0.2.36
+      '@mark1russell7/rigor-statistics': 0.2.38
 
   '@mark1russell7/ste-lint@0.7.0':
     dependencies:
