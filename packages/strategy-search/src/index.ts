@@ -11,6 +11,7 @@ export {
 export {
   greedy,
   greedyProblems,
+  type GreedyCost,
   type GreedyItem,
   type GreedyOptions,
   type GreedyPick,
