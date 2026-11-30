@@ -19,7 +19,7 @@ import { GOALS, type Goal } from "./pareto.ts";
 
 /**
  * The cost of one unit, or the money of a choice. A number is for one budget.
- * A record gives the amount in each budget, by the id of the budget. Since 0.2.0.
+ * A record gives the amount in each budget, by the id of the budget. Since 0.1.4.
  */
 export type GreedyCost = number | Readonly<Record<string, number>>;
 
