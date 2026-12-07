@@ -269,7 +269,7 @@ importers:
         version: 2.1.5
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.38
-        version: 0.2.42
+        version: 0.2.43
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.11
@@ -296,7 +296,7 @@ importers:
         version: 0.2.10
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.0
-        version: 0.2.42
+        version: 0.2.43
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.0.0
@@ -636,8 +636,8 @@ packages:
     resolution: {integrity: sha512-/exYn3Jxc2+8QyE9e6/ZC4NJt29gnFI/dgg8hrPQ32eleHoye4eDsWNIWEYXPCUisyZC08jhG8uT/s0QMbNrJQ==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-statistics@0.2.42':
-    resolution: {integrity: sha512-u/C8EoqbIQk0lbb79lFaVOL0LzdvTo/T2BoPc+gwfMQsshsZ6dXDiCcyTjMC1CanpZEByV5ocNeaWaiE+z1wtA==}
+  '@mark1russell7/rigor-statistics@0.2.43':
+    resolution: {integrity: sha512-+vYZpQa1XHYNwFiARzumnBSiXDoO6QXkGyyksg773x+HBIiAbODHmNaylF7XehFfxpayx4/2s6k6TWIn1DkgjA==}
     engines: {node: '>=22'}
 
   '@mark1russell7/site-pages@0.9.3':
@@ -1961,7 +1961,7 @@ snapshots:
 
   '@mark1russell7/rigor-generators@0.2.10': {}
 
-  '@mark1russell7/rigor-statistics@0.2.42':
+  '@mark1russell7/rigor-statistics@0.2.43':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
 
@@ -1969,7 +1969,7 @@ snapshots:
     dependencies:
       '@mark1russell7/files': 0.0.13
       '@mark1russell7/optional': 1.6.0
-      '@mark1russell7/rigor-statistics': 0.2.42
+      '@mark1russell7/rigor-statistics': 0.2.43
       '@mark1russell7/text': 0.0.35
 
   '@mark1russell7/ste-lint@0.12.0':
