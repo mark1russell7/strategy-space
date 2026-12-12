@@ -269,7 +269,7 @@ importers:
         version: 2.1.5
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.38
-        version: 0.2.43
+        version: 0.2.44
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.11
@@ -296,7 +296,7 @@ importers:
         version: 0.2.10
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.0
-        version: 0.2.43
+        version: 0.2.44
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.0.0
@@ -636,8 +636,8 @@ packages:
     resolution: {integrity: sha512-/exYn3Jxc2+8QyE9e6/ZC4NJt29gnFI/dgg8hrPQ32eleHoye4eDsWNIWEYXPCUisyZC08jhG8uT/s0QMbNrJQ==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-statistics@0.2.43':
-    resolution: {integrity: sha512-+vYZpQa1XHYNwFiARzumnBSiXDoO6QXkGyyksg773x+HBIiAbODHmNaylF7XehFfxpayx4/2s6k6TWIn1DkgjA==}
+  '@mark1russell7/rigor-statistics@0.2.44':
+    resolution: {integrity: sha512-Vhc8rT8yuGbN+AniJjh0xF3BB3IwWqtfcOhZLYBuFyAgD+MfzImRHDvnH3jTn1qUEXcLYyv92TULjqQCSNSN+Q==}
     engines: {node: '>=22'}
 
   '@mark1russell7/site-pages@0.9.4':
@@ -1141,6 +1141,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -1961,7 +1962,7 @@ snapshots:
 
   '@mark1russell7/rigor-generators@0.2.10': {}
 
-  '@mark1russell7/rigor-statistics@0.2.43':
+  '@mark1russell7/rigor-statistics@0.2.44':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
 
@@ -1969,7 +1970,7 @@ snapshots:
     dependencies:
       '@mark1russell7/files': 0.0.13
       '@mark1russell7/optional': 1.6.0
-      '@mark1russell7/rigor-statistics': 0.2.43
+      '@mark1russell7/rigor-statistics': 0.2.44
       '@mark1russell7/text': 0.0.37
 
   '@mark1russell7/ste-lint@0.12.0':
