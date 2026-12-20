@@ -205,7 +205,7 @@ importers:
         version: 0.12.0
       '@mark1russell7/template-cli':
         specifier: ^0.1.5
-        version: 0.1.16
+        version: 0.1.17
       '@swc/core':
         specifier: ^1.15.0
         version: 1.16.31
@@ -269,7 +269,7 @@ importers:
         version: 2.1.5
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.38
-        version: 0.2.44
+        version: 0.2.45
       '@types/node':
         specifier: ^26.6.5
         version: 26.6.12
@@ -296,7 +296,7 @@ importers:
         version: 0.2.10
       '@mark1russell7/rigor-statistics':
         specifier: ^0.2.0
-        version: 0.2.44
+        version: 0.2.45
     devDependencies:
       '@mark1russell7/cue':
         specifier: ^2.0.0
@@ -636,8 +636,8 @@ packages:
     resolution: {integrity: sha512-/exYn3Jxc2+8QyE9e6/ZC4NJt29gnFI/dgg8hrPQ32eleHoye4eDsWNIWEYXPCUisyZC08jhG8uT/s0QMbNrJQ==}
     engines: {node: '>=22'}
 
-  '@mark1russell7/rigor-statistics@0.2.44':
-    resolution: {integrity: sha512-Vhc8rT8yuGbN+AniJjh0xF3BB3IwWqtfcOhZLYBuFyAgD+MfzImRHDvnH3jTn1qUEXcLYyv92TULjqQCSNSN+Q==}
+  '@mark1russell7/rigor-statistics@0.2.45':
+    resolution: {integrity: sha512-/+NTgOj4YyNsiQwozFfzG+Hv7mzqUW/iiVZu1OmeggK4VzzOwvYzMrHgZGBBLvcyBqLIsOzufaaBoqd4/4fSOw==}
     engines: {node: '>=22'}
 
   '@mark1russell7/site-pages@0.9.7':
@@ -658,8 +658,8 @@ packages:
     engines: {node: '>=22'}
     hasBin: true
 
-  '@mark1russell7/template-cli@0.1.16':
-    resolution: {integrity: sha512-kb2xlT7NsnXQFHxumrcjdOQ9h2DF1B3EsgaTRj+Jhu065mUj2i6HbzvSY8wTjes6LdEY225PtOX47dZz970d2w==}
+  '@mark1russell7/template-cli@0.1.17':
+    resolution: {integrity: sha512-x+JnPAEbf9Bo1mvSuduVQuICTq9DcdRd5MmOY/vDjqqhzz8fEEBhHa15Jza9SjfmC5mTDlMcPb7WaV/kKQ4UiA==}
     engines: {node: '>=22.12'}
     hasBin: true
 
@@ -1957,7 +1957,7 @@ snapshots:
 
   '@mark1russell7/rigor-generators@0.2.10': {}
 
-  '@mark1russell7/rigor-statistics@0.2.44':
+  '@mark1russell7/rigor-statistics@0.2.45':
     dependencies:
       '@mark1russell7/rigor-generators': 0.2.10
 
@@ -1965,7 +1965,7 @@ snapshots:
     dependencies:
       '@mark1russell7/files': 0.0.13
       '@mark1russell7/optional': 1.6.0
-      '@mark1russell7/rigor-statistics': 0.2.44
+      '@mark1russell7/rigor-statistics': 0.2.45
       '@mark1russell7/text': 0.0.38
 
   '@mark1russell7/ste-lint@0.12.0':
@@ -1973,7 +1973,7 @@ snapshots:
       '@mark1russell7/files': 0.0.13
       typescript: 6.0.3
 
-  '@mark1russell7/template-cli@0.1.16':
+  '@mark1russell7/template-cli@0.1.17':
     dependencies:
       '@clack/prompts': 1.9.0
 
