@@ -126,6 +126,27 @@ const plan = greedy({
 - With one budget in a record, the choice is the same as with a number budget.
 - With several budgets, the bound `(1 - 1/e) / 2` does not hold. The test `greedy-budgets.test.ts` compares the choice with the best choice on 200 seeded instances with two budgets. The mean ratio is 0.978, with the 95% interval 0.971 to 0.984. The worst ratio is 0.70. A gate holds these values.
 
+## The tree of the attempts
+
+Work on one problem can go through several strategies. An attempt starts from a state of work, uses one strategy and leaves a new state. A fork continues from that state with a different strategy or seed. The tree is a plain list, so a store can keep it.
+
+```ts
+import { attemptPath, endAttempt, forkAttempt, startAttempt } from "@mark1russell7/strategy-search";
+
+let tree = startAttempt([], { strategy: "greedy" });
+const first = tree[0].id;
+// The state is the content hash of the work. The package does not read the work.
+tree = endAttempt(tree, first, { state: "9f2c", values: { cost: 9 } });
+tree = forkAttempt(tree, first, { strategy: "evolve", seed: 7 });
+tree = forkAttempt(tree, first, { strategy: "exact" });
+attemptPath(tree, tree[1].id).map((attempt) => attempt.strategy); // ["greedy", "evolve"]
+```
+
+- The id of an attempt is a hash of its parent, its strategy, its seed and its start state. The same fork two times gives a `RangeError`.
+- A fork starts only from an attempt that ended. An attempt that ended does not change.
+- `attemptLeaves` gives the attempts with no fork: the ends of the work at this time.
+- `attemptProblems` checks a stored tree. It finds a changed record, an unknown parent and a fork that does not start from the state of its parent.
+
 ## The rows
 
 Each evaluation gives one row. A row is plain data, so a store can keep it and a query can read it.

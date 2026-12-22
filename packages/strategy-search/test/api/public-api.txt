@@ -6,6 +6,9 @@
 
 ## . (build/index.d.ts): names
 
+type Attempt: build/attempts.d.ts#Attempt
+type AttemptChoice: build/attempts.d.ts#AttemptChoice
+type AttemptResult: build/attempts.d.ts#AttemptResult
 EVOLVE_DEFAULTS: build/evolve.d.ts#EVOLVE_DEFAULTS
 type EvaluationRow: build/rows.d.ts#EvaluationRow
 type EvolveOptions: build/evolve.d.ts#EvolveOptions
@@ -32,19 +35,66 @@ type SweepCounts: build/rows.d.ts#SweepCounts
 type SweepOptions: build/sweep.d.ts#SweepOptions
 type SweepRun: build/sweep.d.ts#SweepRun
 type SweepSample: build/sweep.d.ts#SweepSample
+attemptLeaves: build/attempts.d.ts#attemptLeaves
+attemptPath: build/attempts.d.ts#attemptPath
+attemptProblems: build/attempts.d.ts#attemptProblems
 crowdingDistances: build/pareto.d.ts#crowdingDistances
 dominates: build/pareto.d.ts#dominates
+endAttempt: build/attempts.d.ts#endAttempt
 evolve: build/evolve.d.ts#evolve
 evolveProblems: build/evolve.d.ts#evolveProblems
+forkAttempt: build/attempts.d.ts#forkAttempt
 frontOf: build/sweep.d.ts#frontOf
 greedy: build/greedy.d.ts#greedy
 greedyProblems: build/greedy.d.ts#greedyProblems
 isRead: build/pareto.d.ts#isRead
 objectiveProblems: build/rows.d.ts#objectiveProblems
 paretoRanks: build/pareto.d.ts#paretoRanks
+startAttempt: build/attempts.d.ts#startAttempt
 sweep: build/sweep.d.ts#sweep
 
 ## Declarations
+
+### build/attempts.d.ts#Attempt
+export interface Attempt {
+  readonly id: string;
+  readonly parent: string | null;
+  readonly strategy: string;
+  readonly seed: number | null;
+  readonly from: string | null;
+  readonly state: string | null;
+  readonly values: Readonly<Record<string, number | null>>;
+}
+
+### build/attempts.d.ts#AttemptChoice
+export interface AttemptChoice {
+  readonly strategy: string;
+  readonly seed?: number | null;
+}
+
+### build/attempts.d.ts#AttemptResult
+export interface AttemptResult {
+  readonly state: string;
+  readonly values?: Readonly<Record<string, number>>;
+}
+
+### build/attempts.d.ts#attemptLeaves
+export declare function attemptLeaves(attempts: readonly Attempt[]): Attempt[];
+
+### build/attempts.d.ts#attemptPath
+export declare function attemptPath(attempts: readonly Attempt[], id: string): Attempt[];
+
+### build/attempts.d.ts#attemptProblems
+export declare function attemptProblems(attempts: readonly Attempt[]): string[];
+
+### build/attempts.d.ts#endAttempt
+export declare function endAttempt(attempts: readonly Attempt[], id: string, result: AttemptResult): Attempt[];
+
+### build/attempts.d.ts#forkAttempt
+export declare function forkAttempt(attempts: readonly Attempt[], parent: string, choice: AttemptChoice): Attempt[];
+
+### build/attempts.d.ts#startAttempt
+export declare function startAttempt(attempts: readonly Attempt[], choice: AttemptChoice, from?: string | null): Attempt[];
 
 ### build/evolve.d.ts#EVOLVE_DEFAULTS
 export declare const EVOLVE_DEFAULTS: {

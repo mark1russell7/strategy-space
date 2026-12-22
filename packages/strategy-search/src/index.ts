@@ -1,4 +1,15 @@
 export {
+  attemptLeaves,
+  attemptPath,
+  attemptProblems,
+  endAttempt,
+  forkAttempt,
+  startAttempt,
+  type Attempt,
+  type AttemptChoice,
+  type AttemptResult,
+} from "./attempts.ts";
+export {
   evolve,
   EVOLVE_DEFAULTS,
   evolveProblems,
