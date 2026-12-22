@@ -237,3 +237,15 @@ With 3 levels, `spaceSize` gives these counts:
 - The packer has 2 × 3 × (6 + 3) × 4 = 216 combinations. The constraint removes 2 × 2 × 3 × 4 = 48 of them, so `base` is 168.
 - The router has 4 × 3 × 3 × 4 = 144 configs with `shared`. It has 3 × 4 = 12 configs with `corners`, so `base` is 156.
 - The product of the two spaces has 168 × 156 = 26208 base configs.
+
+## The design of a sensitivity analysis
+
+`saltelliDesign(space, { n, seed })` gives the configs that a Sobol analysis measures. Each stage of the space is one factor, with its option and its params.
+
+- The matrices `A` and `B` are the two halves of a sample of `2n` configs. The options are the options of a sample, so `draw`, `fixed` and `shapes` work.
+- `AB_i` is the row of `A` with the choice of stage `i` from the row of `B`.
+- The result has the `design` (the rows, with ids only) and the `configs` by id. A design of `k` stages has at most `n * (k + 2)` configs.
+- The Sobol indices need independent stages. When a mix of two rows breaks a constraint, the function throws a `RangeError` that names the stage and the constraint.
+- The option `fixed` can take a stage of a constraint out of the analysis.
+
+The user measures each config one time and computes the indices from the rows. The estimators are statistics, so their home is `@mark1russell7/rigor-statistics`.
