@@ -47,6 +47,10 @@ RaceDrop: build/race.d.ts#RaceDrop
 RaceOptions: build/race.d.ts#RaceOptions
 RaceResult: build/race.d.ts#RaceResult
 STRATEGY_SPACE_SCHEMA: build/strategy-space.d.ts#STRATEGY_SPACE_SCHEMA
+SaltelliConfigs: build/saltelli.d.ts#SaltelliConfigs
+SaltelliDesign: build/saltelli.d.ts#SaltelliDesign
+SaltelliOptions: build/saltelli.d.ts#SaltelliOptions
+SaltelliRow: build/saltelli.d.ts#SaltelliRow
 SampleOptions: build/strategy-space.d.ts#SampleOptions
 ShapeFilter: build/strategy-space.d.ts#ShapeFilter
 SpaceConstraint: build/strategy-space.d.ts#SpaceConstraint
@@ -93,6 +97,7 @@ paramUnit: build/strategy-space.d.ts#paramUnit
 paramValue: build/strategy-space.d.ts#paramValue
 productSpace: build/strategy-space.d.ts#productSpace
 race: build/race.d.ts#race
+saltelliDesign: build/saltelli.d.ts#saltelliDesign
 spaceShapeKinds: build/strategy-space.d.ts#spaceShapeKinds
 spaceSize: build/strategy-space.d.ts#spaceSize
 splitConfig: build/strategy-space.d.ts#splitConfig
@@ -221,6 +226,33 @@ export interface RaceResult {
 
 ### build/race.d.ts#race
 export declare function race(ids: readonly string[], cost: (id: string, input: number) => number, options: RaceOptions): RaceResult;
+
+### build/saltelli.d.ts#SaltelliConfigs
+export interface SaltelliConfigs {
+  readonly design: SaltelliDesign;
+  readonly configs: Readonly<Record<string, StrategyConfig>>;
+}
+
+### build/saltelli.d.ts#SaltelliDesign
+export interface SaltelliDesign {
+  readonly n: number;
+  readonly seed: number;
+  readonly stages: readonly string[];
+  readonly rows: readonly SaltelliRow[];
+}
+
+### build/saltelli.d.ts#SaltelliOptions
+export type SaltelliOptions = Omit<SampleOptions, "mode">;
+
+### build/saltelli.d.ts#SaltelliRow
+export interface SaltelliRow {
+  readonly a: string;
+  readonly b: string;
+  readonly ab: Readonly<Record<string, string>>;
+}
+
+### build/saltelli.d.ts#saltelliDesign
+export declare function saltelliDesign(space: StrategySpace, options: SaltelliOptions): SaltelliConfigs;
 
 ### build/strategy-options.d.ts#AnyOption
 export type AnyOption<S extends string = string> = NumberOption | BooleanOption | EnumOption | ValueOption<unknown, S>;
