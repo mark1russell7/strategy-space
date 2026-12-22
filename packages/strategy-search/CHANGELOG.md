@@ -1,5 +1,12 @@
 # @mark1russell7/strategy-search
 
+## 0.1.5
+
+### Patch Changes
+
+- Updated dependencies [7a33081]
+  - @mark1russell7/strategy-space@0.1.3
+
 ## 0.1.4
 
 ### Patch Changes
