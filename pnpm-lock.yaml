@@ -261,7 +261,7 @@ importers:
         specifier: ^0.2.0
         version: 0.2.12
       '@mark1russell7/strategy-space':
-        specifier: workspace:*
+        specifier: workspace:^
         version: link:../strategy-space
     devDependencies:
       '@mark1russell7/cue':

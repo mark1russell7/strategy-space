@@ -57,7 +57,7 @@
   },
   "dependencies": {
     "@mark1russell7/rigor-generators": "^0.2.0",
-    "@mark1russell7/strategy-space": "workspace:*"
+    "@mark1russell7/strategy-space": "workspace:^"
   },
   "devDependencies": {
     "@mark1russell7/cue": "^6.0.0",
