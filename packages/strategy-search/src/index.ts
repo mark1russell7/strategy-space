@@ -30,6 +30,19 @@ export {
   type GreedyStop,
   type Selection,
 } from "./greedy.ts";
+export {
+  halve,
+  halvingProblems,
+  liveCounts,
+  rankCells,
+  survivalBound,
+  type HalvingCell,
+  type HalvingOptions,
+  type HalvingRound,
+  type HalvingRun,
+  type HalvingSchedule,
+  type HalvingStanding,
+} from "./halving.ts";
 export { crowdingDistances, dominates, GOALS, isRead, paretoRanks, type Goal } from "./pareto.ts";
 export {
   objectiveProblems,

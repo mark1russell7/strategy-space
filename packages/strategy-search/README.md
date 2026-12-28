@@ -1,6 +1,6 @@
 # @mark1russell7/strategy-search
 
-A search over a strategy space of [`@mark1russell7/strategy-space`](../strategy-space). A sweep evaluates each config of a grid or of a seeded sample. A greedy choice adds units of items under a budget. It gives one plain row for each evaluation, with the Pareto rank of the row. The package knows no domain: you give the evaluation as a function.
+A search over a strategy space of [`@mark1russell7/strategy-space`](../strategy-space). A sweep evaluates each config of a grid or of a seeded sample. A greedy choice adds units of items under a budget. A halving screens many candidates on few inputs. It gives one plain row for each evaluation, with the Pareto rank of the row. The package knows no domain: you give the evaluation as a function.
 
 ## Install
 
@@ -125,6 +125,37 @@ const plan = greedy({
 - The scale of a cost is the largest share of a budget that it uses. The gain of an item is its gain for each unit of that scale.
 - With one budget in a record, the choice is the same as with a number budget.
 - With several budgets, the bound `(1 - 1/e) / 2` does not hold. The test `greedy-budgets.test.ts` compares the choice with the best choice on 200 seeded instances with two budgets. The mean ratio is 0.978, with the 95% interval 0.971 to 0.984. The worst ratio is 0.70. A gate holds these values.
+
+## A screen by successive halving
+
+`halve` screens many candidates. Each rung measures the live candidates on its inputs, and keeps the best part for the next rung. Thus most of the cells go to the good candidates.
+
+```ts
+import { halve, survivalBound } from "@mark1russell7/strategy-search";
+
+const schedule = { rungs: [4, 8, 16, 32, 64], eta: 2, keep: 3 };
+// The chance that the best of 42 candidates reaches the last rung, with a gap of 1 standard deviation: 0.946 or more.
+survivalBound(42, schedule, 1);
+
+const run = halve({
+  ids,
+  schedule,
+  // The loss of a candidate on an input, and the hash of its output. The function is pure.
+  cell: (id, input) => ({ loss: lossOf(id, input), hash: hashOf(id, input) }),
+});
+run.live; // the finalists, from the best to the worst
+run.rounds; // the cost of each rung: its inputs, its live candidates and its new cells
+```
+
+- The inputs of a rung start with the inputs of the rung before it. A measured cell counts again, so `halve` calls `cell` one time for each cell.
+- `rungs` gives the inputs of each rung. A rung keeps one of `eta` candidates, and `keep` candidates or more.
+- The rank is the mean loss. A tie goes to the first id in the text order.
+- A copy has the same `hash` as a better candidate on each input of the rung. It goes after each candidate with its own outputs, and `sameAs` names the better candidate.
+- `halvingProblems` gives the problems of a schedule. `liveCounts` gives the count of the candidates at each rung before a run.
+
+A rung with few inputs can drop the best candidate. `survivalBound` gives a lower bound of the chance that this does not occur. The gap is the smallest distance of the best candidate to another one, in standard deviations of the difference on one input. The bound holds for normal differences that are independent from input to input. Seeded screens in `halving.test.ts` hold it.
+
+To drop a candidate only after a test shows that it is worse, use `race` of `@mark1russell7/strategy-space`.
 
 ## The tree of the attempts
 
