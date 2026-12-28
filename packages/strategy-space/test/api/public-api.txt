@@ -6,122 +6,163 @@
 
 ## . (build/index.d.ts): names
 
-AnyOption: build/strategy-options.d.ts#AnyOption
-BUDGET_KEYS: build/terms.d.ts#BUDGET_KEYS
-BooleanOption: build/strategy-options.d.ts#BooleanOption
-COMBINATORS: build/terms.d.ts#COMBINATORS
-type ClaimBreak: build/claim.d.ts#ClaimBreak
-Combinator: build/terms.d.ts#Combinator
-CountOptions: build/terms.d.ts#CountOptions
-DeclaredStrategy: build/strategy-options.d.ts#DeclaredStrategy
-DistinctOptions: build/distinct.d.ts#DistinctOptions
-DistinctRow: build/distinct.d.ts#DistinctRow
-DistinctVerdict: build/distinct.d.ts#DistinctVerdict
-EnumOption: build/strategy-options.d.ts#EnumOption
-EnumerateOptions: build/strategy-space.d.ts#EnumerateOptions
-GridOptions: build/strategy-space.d.ts#GridOptions
-KindOptions: build/strategy-space.d.ts#KindOptions
-ListItem: build/strategy-options.d.ts#ListItem
-MemberRule: build/strategy-space.d.ts#MemberRule
-NoDefault: build/strategy-options.d.ts#NoDefault
-NoDefaultReason: build/strategy-options.d.ts#NoDefaultReason
-NumberOption: build/strategy-options.d.ts#NumberOption
-OPERATOR_SCHEMA: build/operators.d.ts#OPERATOR_SCHEMA
-OPERATOR_SOURCES: build/operators.d.ts#OPERATOR_SOURCES
-Operator: build/operators.d.ts#Operator
-OperatorCount: build/operators.d.ts#OperatorCount
-OperatorSet: build/operators.d.ts#OperatorSet
-OperatorSource: build/operators.d.ts#OperatorSource
-OptionDeclaration: build/strategy-options.d.ts#OptionDeclaration
-OptionIssue: build/strategy-options.d.ts#OptionIssue
-OptionRef: build/strategy-space.d.ts#OptionRef
-OptionScale: build/strategy-options.d.ts#OptionScale
-OptionSchema: build/strategy-options.d.ts#OptionSchema
-OptionSetting: build/strategy-options.d.ts#OptionSetting
-OptionSupports: build/strategy-space.d.ts#OptionSupports
-OutputHashes: build/distinct.d.ts#OutputHashes
-ParamKind: build/strategy-space.d.ts#ParamKind
-ParamValue: build/strategy-space.d.ts#ParamValue
-ParamWhen: build/strategy-space.d.ts#ParamWhen
-RaceDrop: build/race.d.ts#RaceDrop
-RaceOptions: build/race.d.ts#RaceOptions
-RaceResult: build/race.d.ts#RaceResult
-STRATEGY_SPACE_SCHEMA: build/strategy-space.d.ts#STRATEGY_SPACE_SCHEMA
-SaltelliConfigs: build/saltelli.d.ts#SaltelliConfigs
-SaltelliDesign: build/saltelli.d.ts#SaltelliDesign
-SaltelliOptions: build/saltelli.d.ts#SaltelliOptions
-SaltelliRow: build/saltelli.d.ts#SaltelliRow
-SampleOptions: build/strategy-space.d.ts#SampleOptions
-ShapeFilter: build/strategy-space.d.ts#ShapeFilter
-SpaceConstraint: build/strategy-space.d.ts#SpaceConstraint
-SpaceParam: build/strategy-space.d.ts#SpaceParam
-SpaceSize: build/strategy-space.d.ts#SpaceSize
-SpaceSizeOptions: build/strategy-space.d.ts#SpaceSizeOptions
-SpaceStage: build/strategy-space.d.ts#SpaceStage
-StageChoice: build/strategy-space.d.ts#StageChoice
-StageOption: build/strategy-space.d.ts#StageOption
-StrategyConfig: build/strategy-space.d.ts#StrategyConfig
-StrategySpace: build/strategy-space.d.ts#StrategySpace
-StrategyTerm: build/terms.d.ts#StrategyTerm
-SweepOptions: build/strategy-options.d.ts#SweepOptions
-TermCount: build/terms.d.ts#TermCount
-ValueOption: build/strategy-options.d.ts#ValueOption
-canonicalConfig: build/strategy-space.d.ts#canonicalConfig
-canonicalTerm: build/terms.d.ts#canonicalTerm
-checkCombinators: build/terms.d.ts#checkCombinators
-checkConfig: build/strategy-space.d.ts#checkConfig
-checkOperators: build/operators.d.ts#checkOperators
-checkOptions: build/strategy-options.d.ts#checkOptions
-checkSchema: build/strategy-options.d.ts#checkSchema
-checkSpace: build/strategy-space.d.ts#checkSpace
-checkTerm: build/terms.d.ts#checkTerm
-clampOptions: build/strategy-options.d.ts#clampOptions
-configId: build/strategy-space.d.ts#configId
-countOperators: build/operators.d.ts#countOperators
-countSpace: build/terms.d.ts#countSpace
-declarationIssues: build/strategy-options.d.ts#declarationIssues
-dispatchIndex: build/terms.d.ts#dispatchIndex
-distinctCount: build/distinct.d.ts#distinctCount
-distinctness: build/distinct.d.ts#distinctness
-enumerateSpace: build/strategy-space.d.ts#enumerateSpace
-joinConfigs: build/strategy-space.d.ts#joinConfigs
-listOptions: build/strategy-options.d.ts#listOptions
-needsOperator: build/operators.d.ts#needsOperator
-optionDefaults: build/strategy-options.d.ts#optionDefaults
-optionIssue: build/strategy-options.d.ts#optionIssue
-paramActive: build/strategy-space.d.ts#paramActive
-paramAt: build/strategy-space.d.ts#paramAt
-paramLevels: build/strategy-space.d.ts#paramLevels
-paramProblem: build/strategy-space.d.ts#paramProblem
-paramUnit: build/strategy-space.d.ts#paramUnit
-paramValue: build/strategy-space.d.ts#paramValue
-productSpace: build/strategy-space.d.ts#productSpace
-race: build/race.d.ts#race
-saltelliDesign: build/saltelli.d.ts#saltelliDesign
-spaceShapeKinds: build/strategy-space.d.ts#spaceShapeKinds
-spaceSize: build/strategy-space.d.ts#spaceSize
-splitConfig: build/strategy-space.d.ts#splitConfig
-sweepGrid: build/strategy-options.d.ts#sweepGrid
-sweepOf: build/strategy-options.d.ts#sweepOf
-sweepValues: build/strategy-options.d.ts#sweepValues
-termDepth: build/terms.d.ts#termDepth
+AnyOption: .#AnyOption
+BUDGET_KEYS: .#BUDGET_KEYS
+BooleanOption: .#BooleanOption
+COMBINATORS: .#COMBINATORS
+type ClaimBreak: .#ClaimBreak
+Combinator: .#Combinator
+CountOptions: .#CountOptions
+DeclaredStrategy: .#DeclaredStrategy
+DistinctOptions: .#DistinctOptions
+DistinctRow: .#DistinctRow
+DistinctVerdict: .#DistinctVerdict
+EnumOption: .#EnumOption
+EnumerateOptions: .#EnumerateOptions
+GridOptions: .#GridOptions
+KindOptions: .#KindOptions
+ListItem: .#ListItem
+MemberRule: .#MemberRule
+NoDefault: .#NoDefault
+NoDefaultReason: .#NoDefaultReason
+NumberOption: .#NumberOption
+OPERATOR_SCHEMA: .#OPERATOR_SCHEMA
+OPERATOR_SOURCES: .#OPERATOR_SOURCES
+Operator: .#Operator
+OperatorCount: .#OperatorCount
+OperatorSet: .#OperatorSet
+OperatorSource: .#OperatorSource
+OptionDeclaration: .#OptionDeclaration
+OptionIssue: .#OptionIssue
+OptionRef: .#OptionRef
+OptionScale: .#OptionScale
+OptionSchema: .#OptionSchema
+OptionSetting: .#OptionSetting
+OptionSupports: .#OptionSupports
+OutputHashes: .#OutputHashes
+ParamKind: .#ParamKind
+ParamValue: .#ParamValue
+ParamWhen: .#ParamWhen
+RaceDrop: .#RaceDrop
+RaceOptions: .#RaceOptions
+RaceResult: .#RaceResult
+STRATEGY_SPACE_SCHEMA: .#STRATEGY_SPACE_SCHEMA
+SaltelliConfigs: .#SaltelliConfigs
+SaltelliDesign: .#SaltelliDesign
+SaltelliOptions: .#SaltelliOptions
+SaltelliRow: .#SaltelliRow
+SampleOptions: .#SampleOptions
+ShapeFilter: .#ShapeFilter
+SpaceConstraint: .#SpaceConstraint
+SpaceParam: .#SpaceParam
+SpaceSize: .#SpaceSize
+SpaceSizeOptions: .#SpaceSizeOptions
+SpaceStage: .#SpaceStage
+StageChoice: .#StageChoice
+StageOption: .#StageOption
+StrategyConfig: .#StrategyConfig
+StrategySpace: .#StrategySpace
+StrategyTerm: .#StrategyTerm
+SweepOptions: .#SweepOptions
+TermCount: .#TermCount
+ValueOption: .#ValueOption
+canonicalConfig: .#canonicalConfig
+canonicalTerm: .#canonicalTerm
+checkCombinators: .#checkCombinators
+checkConfig: .#checkConfig
+checkOperators: .#checkOperators
+checkOptions: .#checkOptions
+checkSchema: .#checkSchema
+checkSpace: .#checkSpace
+checkTerm: .#checkTerm
+clampOptions: .#clampOptions
+configId: .#configId
+countOperators: .#countOperators
+countSpace: .#countSpace
+declarationIssues: .#declarationIssues
+dispatchIndex: .#dispatchIndex
+distinctCount: .#distinctCount
+distinctness: .#distinctness
+enumerateSpace: .#enumerateSpace
+joinConfigs: .#joinConfigs
+listOptions: .#listOptions
+needsOperator: .#needsOperator
+optionDefaults: .#optionDefaults
+optionIssue: .#optionIssue
+paramActive: .#paramActive
+paramAt: .#paramAt
+paramLevels: .#paramLevels
+paramProblem: .#paramProblem
+paramUnit: .#paramUnit
+paramValue: .#paramValue
+productSpace: .#productSpace
+race: .#race
+saltelliDesign: .#saltelliDesign
+spaceShapeKinds: .#spaceShapeKinds
+spaceSize: .#spaceSize
+splitConfig: .#splitConfig
+sweepGrid: .#sweepGrid
+sweepOf: .#sweepOf
+sweepValues: .#sweepValues
+termDepth: .#termDepth
 
 ## Declarations
 
-### build/claim.d.ts#ClaimBreak
+### .#AnyOption
+export type AnyOption<S extends string = string> = NumberOption | BooleanOption | EnumOption | ValueOption<unknown, S>;
+
+### .#BUDGET_KEYS
+export declare const BUDGET_KEYS: readonly string[];
+
+### .#BooleanOption
+export interface BooleanOption extends OptionBase {
+  readonly type: "boolean";
+  readonly default?: boolean;
+}
+
+### .#COMBINATORS
+export declare const COMBINATORS: readonly Combinator[];
+
+### .#ClaimBreak
 export interface ClaimBreak {
   readonly claim: string;
   readonly detail: string;
   readonly inputs: readonly string[];
 }
 
-### build/distinct.d.ts#DistinctOptions
+### .#Combinator
+export interface Combinator {
+  readonly name: string;
+  readonly min: number;
+  readonly max: number;
+  readonly ordered: boolean;
+  readonly distinct: boolean;
+  readonly spec?: "object" | "limits";
+  readonly summary: string;
+}
+
+### .#CountOptions
+export interface CountOptions extends ShapeFilter {
+  readonly depth: number;
+  readonly levels: number;
+  readonly combinators?: readonly Combinator[];
+  readonly specs?: Readonly<Record<string, bigint | readonly bigint[]>>;
+}
+
+### .#DeclaredStrategy
+export interface DeclaredStrategy<O extends object = object, S extends string = string> {
+  readonly name: string;
+  readonly defaults: O;
+  readonly schema?: OptionSchema<O, S>;
+}
+
+### .#DistinctOptions
 export interface DistinctOptions {
   readonly inputs: readonly string[];
   readonly refused?: string;
 }
 
-### build/distinct.d.ts#DistinctRow
+### .#DistinctRow
 export interface DistinctRow {
   readonly id: string;
   readonly stage: string;
@@ -133,144 +174,10 @@ export interface DistinctRow {
   readonly differsOn: Readonly<Record<string, string>>;
 }
 
-### build/distinct.d.ts#DistinctVerdict
+### .#DistinctVerdict
 export type DistinctVerdict = "distinct" | "same" | "no-read";
 
-### build/distinct.d.ts#OutputHashes
-export interface OutputHashes {
-  readonly id: string;
-  readonly stage: string;
-  readonly outputs: Readonly<Record<string, string>>;
-}
-
-### build/distinct.d.ts#distinctCount
-export declare function distinctCount(rows: readonly DistinctRow[]): number;
-
-### build/distinct.d.ts#distinctness
-export declare function distinctness(operators: readonly OutputHashes[], variants: readonly OutputHashes[], options: DistinctOptions): DistinctRow[];
-
-### build/operators.d.ts#OPERATOR_SCHEMA
-export declare const OPERATOR_SCHEMA = "strategy-operators/1";
-
-### build/operators.d.ts#OPERATOR_SOURCES
-export declare const OPERATOR_SOURCES: readonly ["literature", "ours", "mutation"];
-
-### build/operators.d.ts#Operator
-export interface Operator {
-  readonly id: string;
-  readonly stage: string;
-  readonly source: OperatorSource;
-  readonly parent?: string;
-  readonly cite?: string;
-  readonly test: string | readonly string[];
-  readonly summary: string;
-}
-
-### build/operators.d.ts#OperatorCount
-export interface OperatorCount {
-  readonly total: number;
-  readonly byStage: Readonly<Record<string, number>>;
-  readonly bySource: Readonly<Record<OperatorSource, number>>;
-}
-
-### build/operators.d.ts#OperatorSet
-export interface OperatorSet {
-  readonly schema: typeof OPERATOR_SCHEMA;
-  readonly engine: string;
-  readonly operators: readonly Operator[];
-}
-
-### build/operators.d.ts#OperatorSource
-export type OperatorSource = (typeof OPERATOR_SOURCES)[number];
-
-### build/operators.d.ts#checkOperators
-export declare function checkOperators(space: StrategySpace, set: OperatorSet): ClaimBreak[];
-
-### build/operators.d.ts#countOperators
-export declare function countOperators(set: OperatorSet): OperatorCount;
-
-### build/operators.d.ts#needsOperator
-export declare function needsOperator(option: StageOption): boolean;
-
-### build/race.d.ts#RaceDrop
-export interface RaceDrop {
-  readonly id: string;
-  readonly inputs: number;
-  readonly best: string;
-  readonly gap: number;
-  readonly p: number;
-  readonly adjusted: number;
-}
-
-### build/race.d.ts#RaceOptions
-export interface RaceOptions {
-  readonly inputs: number;
-  readonly first?: number;
-  readonly level?: number;
-  readonly keep?: number;
-  readonly seed?: number;
-  readonly exactMax?: number;
-  readonly runs?: number;
-}
-
-### build/race.d.ts#RaceResult
-export interface RaceResult {
-  readonly best: string;
-  readonly live: readonly string[];
-  readonly means: Readonly<Record<string, number>>;
-  readonly drops: readonly RaceDrop[];
-  readonly inputs: number;
-  readonly measured: number;
-  readonly full: number;
-}
-
-### build/race.d.ts#race
-export declare function race(ids: readonly string[], cost: (id: string, input: number) => number, options: RaceOptions): RaceResult;
-
-### build/saltelli.d.ts#SaltelliConfigs
-export interface SaltelliConfigs {
-  readonly design: SaltelliDesign;
-  readonly configs: Readonly<Record<string, StrategyConfig>>;
-}
-
-### build/saltelli.d.ts#SaltelliDesign
-export interface SaltelliDesign {
-  readonly n: number;
-  readonly seed: number;
-  readonly stages: readonly string[];
-  readonly rows: readonly SaltelliRow[];
-}
-
-### build/saltelli.d.ts#SaltelliOptions
-export type SaltelliOptions = Omit<SampleOptions, "mode">;
-
-### build/saltelli.d.ts#SaltelliRow
-export interface SaltelliRow {
-  readonly a: string;
-  readonly b: string;
-  readonly ab: Readonly<Record<string, string>>;
-}
-
-### build/saltelli.d.ts#saltelliDesign
-export declare function saltelliDesign(space: StrategySpace, options: SaltelliOptions): SaltelliConfigs;
-
-### build/strategy-options.d.ts#AnyOption
-export type AnyOption<S extends string = string> = NumberOption | BooleanOption | EnumOption | ValueOption<unknown, S>;
-
-### build/strategy-options.d.ts#BooleanOption
-export interface BooleanOption extends OptionBase {
-  readonly type: "boolean";
-  readonly default?: boolean;
-}
-
-### build/strategy-options.d.ts#DeclaredStrategy
-export interface DeclaredStrategy<O extends object = object, S extends string = string> {
-  readonly name: string;
-  readonly defaults: O;
-  readonly schema?: OptionSchema<O, S>;
-}
-
-### build/strategy-options.d.ts#EnumOption
+### .#EnumOption
 export interface EnumOption<V extends string = string> extends OptionBase {
   readonly type: "enum";
   readonly values: readonly V[];
@@ -278,19 +185,44 @@ export interface EnumOption<V extends string = string> extends OptionBase {
   readonly default?: V;
 }
 
-### build/strategy-options.d.ts#ListItem
+### .#EnumerateOptions
+export type EnumerateOptions = GridOptions | SampleOptions;
+
+### .#GridOptions
+export interface GridOptions extends ShapeFilter {
+  readonly mode: "grid";
+  readonly levels: number;
+  readonly limit?: number;
+}
+
+### .#KindOptions
+export interface KindOptions {
+  readonly kinds?: readonly string[];
+}
+
+### .#ListItem
 export type ListItem<S extends string = string> = ItemOf<AnyOption<S>>;
 
-### build/strategy-options.d.ts#NoDefault
+### .#MemberRule
+export interface MemberRule {
+  readonly min: number;
+  readonly max: number;
+  readonly ordered: boolean;
+  readonly pool?: readonly (readonly StrategyConfig[])[];
+  readonly view?: "bounds";
+  readonly chooses?: boolean;
+}
+
+### .#NoDefault
 export interface NoDefault {
   readonly reason: NoDefaultReason;
   readonly describe: string;
 }
 
-### build/strategy-options.d.ts#NoDefaultReason
+### .#NoDefaultReason
 export type NoDefaultReason = "unset" | "required" | "derived" | "function";
 
-### build/strategy-options.d.ts#NumberOption
+### .#NumberOption
 export interface NumberOption extends OptionBase {
   readonly type: "number" | "integer";
   readonly min: number;
@@ -303,10 +235,44 @@ export interface NumberOption extends OptionBase {
   readonly default?: number;
 }
 
-### build/strategy-options.d.ts#OptionDeclaration
+### .#OPERATOR_SCHEMA
+export declare const OPERATOR_SCHEMA = "strategy-operators/1";
+
+### .#OPERATOR_SOURCES
+export declare const OPERATOR_SOURCES: readonly ["literature", "ours", "mutation"];
+
+### .#Operator
+export interface Operator {
+  readonly id: string;
+  readonly stage: string;
+  readonly source: OperatorSource;
+  readonly parent?: string;
+  readonly cite?: string;
+  readonly test: string | readonly string[];
+  readonly summary: string;
+}
+
+### .#OperatorCount
+export interface OperatorCount {
+  readonly total: number;
+  readonly byStage: Readonly<Record<string, number>>;
+  readonly bySource: Readonly<Record<OperatorSource, number>>;
+}
+
+### .#OperatorSet
+export interface OperatorSet {
+  readonly schema: typeof OPERATOR_SCHEMA;
+  readonly engine: string;
+  readonly operators: readonly Operator[];
+}
+
+### .#OperatorSource
+export type OperatorSource = (typeof OPERATOR_SOURCES)[number];
+
+### .#OptionDeclaration
 export type OptionDeclaration<V, S extends string = string> = [V] extends [number] ? NumberOption : [V] extends [boolean] ? BooleanOption : [V] extends [string] ? string extends V ? EnumOption<V> | ValueOption<V, S> : EnumOption<V> : [Extract<V, string>] extends [never] ? ValueOption<V, S> : EnumOption<Extract<V, string>> | ValueOption<V, S>;
 
-### build/strategy-options.d.ts#OptionIssue
+### .#OptionIssue
 export interface OptionIssue {
   readonly key: string;
   readonly value: unknown;
@@ -314,25 +280,220 @@ export interface OptionIssue {
   readonly message: string;
 }
 
-### build/strategy-options.d.ts#OptionScale
+### .#OptionRef
+export interface OptionRef {
+  readonly stage: string;
+  readonly option: string | null;
+}
+
+### .#OptionScale
 export type OptionScale = "linear" | "log";
 
-### build/strategy-options.d.ts#OptionSchema
+### .#OptionSchema
 export type OptionSchema<O, S extends string = string> = { readonly [K in keyof O]-?: OptionDeclaration<NonNullable<O[K]>, S>; };
 
-### build/strategy-options.d.ts#OptionSetting
+### .#OptionSetting
 export interface OptionSetting<O extends object> {
   readonly name: string;
   readonly options: Partial<O>;
 }
 
-### build/strategy-options.d.ts#SweepOptions
+### .#OptionSupports
+export interface OptionSupports {
+  readonly shape?: readonly string[];
+}
+
+### .#OutputHashes
+export interface OutputHashes {
+  readonly id: string;
+  readonly stage: string;
+  readonly outputs: Readonly<Record<string, string>>;
+}
+
+### .#ParamKind
+export type ParamKind = "int" | "real" | "enum" | "bool";
+
+### .#ParamValue
+export type ParamValue = number | string | boolean;
+
+### .#ParamWhen
+export interface ParamWhen {
+  readonly param: string;
+  readonly in: readonly ParamValue[];
+}
+
+### .#RaceDrop
+export interface RaceDrop {
+  readonly id: string;
+  readonly inputs: number;
+  readonly best: string;
+  readonly gap: number;
+  readonly p: number;
+  readonly adjusted: number;
+}
+
+### .#RaceOptions
+export interface RaceOptions {
+  readonly inputs: number;
+  readonly first?: number;
+  readonly level?: number;
+  readonly keep?: number;
+  readonly seed?: number;
+  readonly exactMax?: number;
+  readonly runs?: number;
+}
+
+### .#RaceResult
+export interface RaceResult {
+  readonly best: string;
+  readonly live: readonly string[];
+  readonly means: Readonly<Record<string, number>>;
+  readonly drops: readonly RaceDrop[];
+  readonly inputs: number;
+  readonly measured: number;
+  readonly full: number;
+}
+
+### .#STRATEGY_SPACE_SCHEMA
+export declare const STRATEGY_SPACE_SCHEMA = "strategy-space/1";
+
+### .#SaltelliConfigs
+export interface SaltelliConfigs {
+  readonly design: SaltelliDesign;
+  readonly configs: Readonly<Record<string, StrategyConfig>>;
+}
+
+### .#SaltelliDesign
+export interface SaltelliDesign {
+  readonly n: number;
+  readonly seed: number;
+  readonly stages: readonly string[];
+  readonly rows: readonly SaltelliRow[];
+}
+
+### .#SaltelliOptions
+export type SaltelliOptions = Omit<SampleOptions, "mode">;
+
+### .#SaltelliRow
+export interface SaltelliRow {
+  readonly a: string;
+  readonly b: string;
+  readonly ab: Readonly<Record<string, string>>;
+}
+
+### .#SampleOptions
+export interface SampleOptions extends ShapeFilter {
+  readonly mode: "sample";
+  readonly n: number;
+  readonly seed: number;
+  readonly meta?: "skip" | "sample";
+  readonly maxTries?: number;
+  readonly draw?: "reject" | "walk";
+  readonly fixed?: Readonly<Record<string, string>>;
+}
+
+### .#ShapeFilter
+export interface ShapeFilter extends KindOptions {
+  readonly shapes?: readonly string[];
+}
+
+### .#SpaceConstraint
+export interface SpaceConstraint {
+  readonly if: OptionRef;
+  readonly then: OptionRef | {
+    readonly not: OptionRef;
+  };
+}
+
+### .#SpaceParam
+export interface SpaceParam {
+  readonly name: string;
+  readonly kind: ParamKind;
+  readonly min?: number;
+  readonly max?: number;
+  readonly step?: number;
+  readonly scale?: "linear" | "log";
+  readonly values?: readonly (string | number)[];
+  readonly default: ParamValue;
+  readonly when?: ParamWhen;
+}
+
+### .#SpaceSize
+export interface SpaceSize {
+  readonly base: bigint;
+  readonly meta: bigint | null;
+}
+
+### .#SpaceSizeOptions
+export interface SpaceSizeOptions extends ShapeFilter {
+  readonly levels: number;
+  readonly maxMeta?: bigint;
+}
+
+### .#SpaceStage
+export interface SpaceStage {
+  readonly name: string;
+  readonly options: readonly StageOption[];
+  readonly optional?: boolean;
+  readonly omitUnused?: boolean;
+}
+
+### .#StageChoice
+export interface StageChoice {
+  readonly option: string;
+  readonly params?: Readonly<Record<string, ParamValue>>;
+  readonly members?: readonly StrategyConfig[];
+}
+
+### .#StageOption
+export interface StageOption {
+  readonly id: string;
+  readonly params: readonly SpaceParam[];
+  readonly members?: MemberRule;
+  readonly supports?: OptionSupports;
+  readonly identity?: boolean;
+}
+
+### .#StrategyConfig
+export interface StrategyConfig {
+  readonly space: string;
+  readonly stages: Readonly<Record<string, StageChoice | null>>;
+}
+
+### .#StrategySpace
+export interface StrategySpace {
+  readonly schema: typeof STRATEGY_SPACE_SCHEMA;
+  readonly engine: string;
+  readonly version: string;
+  readonly stages: readonly SpaceStage[];
+  readonly constraints?: readonly SpaceConstraint[];
+  readonly named?: Readonly<Record<string, StrategyConfig>>;
+  readonly parts?: readonly StrategySpace[];
+}
+
+### .#StrategyTerm
+export type StrategyTerm = {
+  readonly config: StrategyConfig;
+} | {
+  readonly combinator: string;
+  readonly args: readonly StrategyTerm[];
+  readonly spec?: Readonly<Record<string, unknown>>;
+};
+
+### .#SweepOptions
 export interface SweepOptions {
   readonly count?: number;
   readonly special?: boolean;
 }
 
-### build/strategy-options.d.ts#ValueOption
+### .#TermCount
+export interface TermCount {
+  readonly base: bigint;
+  readonly upTo: readonly bigint[];
+  readonly total: bigint;
+}
+
+### .#ValueOption
 export interface ValueOption<V = unknown, S extends string = string> extends OptionBase {
   readonly type: "function" | "strategy" | "list" | "object";
   readonly step?: S;
@@ -347,284 +508,123 @@ export interface ValueOption<V = unknown, S extends string = string> extends Opt
   readonly default?: V;
 }
 
-### build/strategy-options.d.ts#checkOptions
+### .#canonicalConfig
+export declare function canonicalConfig(space: StrategySpace, config: StrategyConfig): StrategyConfig;
+
+### .#canonicalTerm
+export declare function canonicalTerm(term: StrategyTerm, combinators?: readonly Combinator[], space?: StrategySpace): StrategyTerm;
+
+### .#checkCombinators
+export declare function checkCombinators(combinators: readonly Combinator[]): ClaimBreak[];
+
+### .#checkConfig
+export declare function checkConfig(space: StrategySpace, config: StrategyConfig, options?: ShapeFilter): ClaimBreak[];
+
+### .#checkOperators
+export declare function checkOperators(space: StrategySpace, set: OperatorSet): ClaimBreak[];
+
+### .#checkOptions
 export declare function checkOptions<O extends object>(strategy: DeclaredStrategy<O>, options: Partial<O>): OptionIssue[];
 
-### build/strategy-options.d.ts#checkSchema
+### .#checkSchema
 export declare function checkSchema(strategy: DeclaredStrategy): string[];
 
-### build/strategy-options.d.ts#clampOptions
+### .#checkSpace
+export declare function checkSpace(space: StrategySpace, kindOptions?: KindOptions): ClaimBreak[];
+
+### .#checkTerm
+export declare function checkTerm(space: StrategySpace, term: StrategyTerm, combinators?: readonly Combinator[]): ClaimBreak[];
+
+### .#clampOptions
 export declare function clampOptions<O extends object>(strategy: DeclaredStrategy<O>, options: Partial<O>): Partial<O>;
 
-### build/strategy-options.d.ts#declarationIssues
+### .#configId
+export declare function configId(space: StrategySpace, config: StrategyConfig): string;
+
+### .#countOperators
+export declare function countOperators(set: OperatorSet): OperatorCount;
+
+### .#countSpace
+export declare function countSpace(space: StrategySpace, options: CountOptions): TermCount;
+
+### .#declarationIssues
 export declare function declarationIssues(key: string, d: AnyOption): string[];
 
-### build/strategy-options.d.ts#listOptions
+### .#dispatchIndex
+export declare function dispatchIndex(limits: readonly number[], value: number): number;
+
+### .#distinctCount
+export declare function distinctCount(rows: readonly DistinctRow[]): number;
+
+### .#distinctness
+export declare function distinctness(operators: readonly OutputHashes[], variants: readonly OutputHashes[], options: DistinctOptions): DistinctRow[];
+
+### .#enumerateSpace
+export declare function enumerateSpace(space: StrategySpace, options: EnumerateOptions): StrategyConfig[];
+
+### .#joinConfigs
+export declare function joinConfigs(space: string, parts: readonly StrategyConfig[]): StrategyConfig;
+
+### .#listOptions
 export declare function listOptions<O extends object, S extends string = string>(strategy: DeclaredStrategy<O, S>): {
   readonly key: keyof O & string;
   readonly declaration: AnyOption<S>;
   readonly value: unknown;
 }[];
 
-### build/strategy-options.d.ts#optionDefaults
+### .#needsOperator
+export declare function needsOperator(option: StageOption): boolean;
+
+### .#optionDefaults
 export declare function optionDefaults<O extends object, S extends string = string>(strategy: DeclaredStrategy<O, S>): Partial<O>;
 
-### build/strategy-options.d.ts#optionIssue
+### .#optionIssue
 export declare function optionIssue(key: string, value: unknown, d: AnyOption): OptionIssue | undefined;
 
-### build/strategy-options.d.ts#sweepGrid
-export declare function sweepGrid<O extends object>(strategy: DeclaredStrategy<O>, keys: readonly (keyof O & string)[], options?: SweepOptions): OptionSetting<O>[];
-
-### build/strategy-options.d.ts#sweepOf
-export declare function sweepOf<O extends object>(strategy: DeclaredStrategy<O>, key: keyof O & string, options?: SweepOptions): OptionSetting<O>[];
-
-### build/strategy-options.d.ts#sweepValues
-export declare function sweepValues(declaration: AnyOption, options?: SweepOptions): unknown[];
-
-### build/strategy-space.d.ts#EnumerateOptions
-export type EnumerateOptions = GridOptions | SampleOptions;
-
-### build/strategy-space.d.ts#GridOptions
-export interface GridOptions extends ShapeFilter {
-  readonly mode: "grid";
-  readonly levels: number;
-  readonly limit?: number;
-}
-
-### build/strategy-space.d.ts#KindOptions
-export interface KindOptions {
-  readonly kinds?: readonly string[];
-}
-
-### build/strategy-space.d.ts#MemberRule
-export interface MemberRule {
-  readonly min: number;
-  readonly max: number;
-  readonly ordered: boolean;
-  readonly pool?: readonly (readonly StrategyConfig[])[];
-  readonly view?: "bounds";
-  readonly chooses?: boolean;
-}
-
-### build/strategy-space.d.ts#OptionRef
-export interface OptionRef {
-  readonly stage: string;
-  readonly option: string | null;
-}
-
-### build/strategy-space.d.ts#OptionSupports
-export interface OptionSupports {
-  readonly shape?: readonly string[];
-}
-
-### build/strategy-space.d.ts#ParamKind
-export type ParamKind = "int" | "real" | "enum" | "bool";
-
-### build/strategy-space.d.ts#ParamValue
-export type ParamValue = number | string | boolean;
-
-### build/strategy-space.d.ts#ParamWhen
-export interface ParamWhen {
-  readonly param: string;
-  readonly in: readonly ParamValue[];
-}
-
-### build/strategy-space.d.ts#STRATEGY_SPACE_SCHEMA
-export declare const STRATEGY_SPACE_SCHEMA = "strategy-space/1";
-
-### build/strategy-space.d.ts#SampleOptions
-export interface SampleOptions extends ShapeFilter {
-  readonly mode: "sample";
-  readonly n: number;
-  readonly seed: number;
-  readonly meta?: "skip" | "sample";
-  readonly maxTries?: number;
-  readonly draw?: "reject" | "walk";
-  readonly fixed?: Readonly<Record<string, string>>;
-}
-
-### build/strategy-space.d.ts#ShapeFilter
-export interface ShapeFilter extends KindOptions {
-  readonly shapes?: readonly string[];
-}
-
-### build/strategy-space.d.ts#SpaceConstraint
-export interface SpaceConstraint {
-  readonly if: OptionRef;
-  readonly then: OptionRef | {
-    readonly not: OptionRef;
-  };
-}
-
-### build/strategy-space.d.ts#SpaceParam
-export interface SpaceParam {
-  readonly name: string;
-  readonly kind: ParamKind;
-  readonly min?: number;
-  readonly max?: number;
-  readonly step?: number;
-  readonly scale?: "linear" | "log";
-  readonly values?: readonly (string | number)[];
-  readonly default: ParamValue;
-  readonly when?: ParamWhen;
-}
-
-### build/strategy-space.d.ts#SpaceSize
-export interface SpaceSize {
-  readonly base: bigint;
-  readonly meta: bigint | null;
-}
-
-### build/strategy-space.d.ts#SpaceSizeOptions
-export interface SpaceSizeOptions extends ShapeFilter {
-  readonly levels: number;
-  readonly maxMeta?: bigint;
-}
-
-### build/strategy-space.d.ts#SpaceStage
-export interface SpaceStage {
-  readonly name: string;
-  readonly options: readonly StageOption[];
-  readonly optional?: boolean;
-  readonly omitUnused?: boolean;
-}
-
-### build/strategy-space.d.ts#StageChoice
-export interface StageChoice {
-  readonly option: string;
-  readonly params?: Readonly<Record<string, ParamValue>>;
-  readonly members?: readonly StrategyConfig[];
-}
-
-### build/strategy-space.d.ts#StageOption
-export interface StageOption {
-  readonly id: string;
-  readonly params: readonly SpaceParam[];
-  readonly members?: MemberRule;
-  readonly supports?: OptionSupports;
-  readonly identity?: boolean;
-}
-
-### build/strategy-space.d.ts#StrategyConfig
-export interface StrategyConfig {
-  readonly space: string;
-  readonly stages: Readonly<Record<string, StageChoice | null>>;
-}
-
-### build/strategy-space.d.ts#StrategySpace
-export interface StrategySpace {
-  readonly schema: typeof STRATEGY_SPACE_SCHEMA;
-  readonly engine: string;
-  readonly version: string;
-  readonly stages: readonly SpaceStage[];
-  readonly constraints?: readonly SpaceConstraint[];
-  readonly named?: Readonly<Record<string, StrategyConfig>>;
-  readonly parts?: readonly StrategySpace[];
-}
-
-### build/strategy-space.d.ts#canonicalConfig
-export declare function canonicalConfig(space: StrategySpace, config: StrategyConfig): StrategyConfig;
-
-### build/strategy-space.d.ts#checkConfig
-export declare function checkConfig(space: StrategySpace, config: StrategyConfig, options?: ShapeFilter): ClaimBreak[];
-
-### build/strategy-space.d.ts#checkSpace
-export declare function checkSpace(space: StrategySpace, kindOptions?: KindOptions): ClaimBreak[];
-
-### build/strategy-space.d.ts#configId
-export declare function configId(space: StrategySpace, config: StrategyConfig): string;
-
-### build/strategy-space.d.ts#enumerateSpace
-export declare function enumerateSpace(space: StrategySpace, options: EnumerateOptions): StrategyConfig[];
-
-### build/strategy-space.d.ts#joinConfigs
-export declare function joinConfigs(space: string, parts: readonly StrategyConfig[]): StrategyConfig;
-
-### build/strategy-space.d.ts#paramActive
+### .#paramActive
 export declare function paramActive(param: SpaceParam, values: Readonly<Record<string, ParamValue>>): boolean;
 
-### build/strategy-space.d.ts#paramAt
+### .#paramAt
 export declare function paramAt(param: SpaceParam, t: number): number;
 
-### build/strategy-space.d.ts#paramLevels
+### .#paramLevels
 export declare function paramLevels(param: SpaceParam, levels: number): ParamValue[];
 
-### build/strategy-space.d.ts#paramProblem
+### .#paramProblem
 export declare function paramProblem(param: SpaceParam, value: unknown): string | undefined;
 
-### build/strategy-space.d.ts#paramUnit
+### .#paramUnit
 export declare function paramUnit(param: SpaceParam, value: number): number;
 
-### build/strategy-space.d.ts#paramValue
+### .#paramValue
 export declare function paramValue(param: SpaceParam, value: ParamValue): ParamValue;
 
-### build/strategy-space.d.ts#productSpace
+### .#productSpace
 export declare function productSpace(a: StrategySpace, b: StrategySpace, name: string): StrategySpace;
 
-### build/strategy-space.d.ts#spaceShapeKinds
+### .#race
+export declare function race(ids: readonly string[], cost: (id: string, input: number) => number, options: RaceOptions): RaceResult;
+
+### .#saltelliDesign
+export declare function saltelliDesign(space: StrategySpace, options: SaltelliOptions): SaltelliConfigs;
+
+### .#spaceShapeKinds
 export declare function spaceShapeKinds(space: StrategySpace, options?: KindOptions): string[];
 
-### build/strategy-space.d.ts#spaceSize
+### .#spaceSize
 export declare function spaceSize(space: StrategySpace, options: SpaceSizeOptions): SpaceSize;
 
-### build/strategy-space.d.ts#splitConfig
+### .#splitConfig
 export declare function splitConfig(config: StrategyConfig, engine: string): StrategyConfig;
 
-### build/terms.d.ts#BUDGET_KEYS
-export declare const BUDGET_KEYS: readonly string[];
+### .#sweepGrid
+export declare function sweepGrid<O extends object>(strategy: DeclaredStrategy<O>, keys: readonly (keyof O & string)[], options?: SweepOptions): OptionSetting<O>[];
 
-### build/terms.d.ts#COMBINATORS
-export declare const COMBINATORS: readonly Combinator[];
+### .#sweepOf
+export declare function sweepOf<O extends object>(strategy: DeclaredStrategy<O>, key: keyof O & string, options?: SweepOptions): OptionSetting<O>[];
 
-### build/terms.d.ts#Combinator
-export interface Combinator {
-  readonly name: string;
-  readonly min: number;
-  readonly max: number;
-  readonly ordered: boolean;
-  readonly distinct: boolean;
-  readonly spec?: "object" | "limits";
-  readonly summary: string;
-}
+### .#sweepValues
+export declare function sweepValues(declaration: AnyOption, options?: SweepOptions): unknown[];
 
-### build/terms.d.ts#CountOptions
-export interface CountOptions extends ShapeFilter {
-  readonly depth: number;
-  readonly levels: number;
-  readonly combinators?: readonly Combinator[];
-  readonly specs?: Readonly<Record<string, bigint | readonly bigint[]>>;
-}
-
-### build/terms.d.ts#StrategyTerm
-export type StrategyTerm = {
-  readonly config: StrategyConfig;
-} | {
-  readonly combinator: string;
-  readonly args: readonly StrategyTerm[];
-  readonly spec?: Readonly<Record<string, unknown>>;
-};
-
-### build/terms.d.ts#TermCount
-export interface TermCount {
-  readonly base: bigint;
-  readonly upTo: readonly bigint[];
-  readonly total: bigint;
-}
-
-### build/terms.d.ts#canonicalTerm
-export declare function canonicalTerm(term: StrategyTerm, combinators?: readonly Combinator[], space?: StrategySpace): StrategyTerm;
-
-### build/terms.d.ts#checkCombinators
-export declare function checkCombinators(combinators: readonly Combinator[]): ClaimBreak[];
-
-### build/terms.d.ts#checkTerm
-export declare function checkTerm(space: StrategySpace, term: StrategyTerm, combinators?: readonly Combinator[]): ClaimBreak[];
-
-### build/terms.d.ts#countSpace
-export declare function countSpace(space: StrategySpace, options: CountOptions): TermCount;
-
-### build/terms.d.ts#dispatchIndex
-export declare function dispatchIndex(limits: readonly number[], value: number): number;
-
-### build/terms.d.ts#termDepth
+### .#termDepth
 export declare function termDepth(term: StrategyTerm): number;
