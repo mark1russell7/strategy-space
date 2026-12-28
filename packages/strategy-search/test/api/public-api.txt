@@ -25,6 +25,12 @@ type GreedyOptions: build/greedy.d.ts#GreedyOptions
 type GreedyPick: build/greedy.d.ts#GreedyPick
 type GreedyRun: build/greedy.d.ts#GreedyRun
 type GreedyStop: build/greedy.d.ts#GreedyStop
+type HalvingCell: build/halving.d.ts#HalvingCell
+type HalvingOptions: build/halving.d.ts#HalvingOptions
+type HalvingRound: build/halving.d.ts#HalvingRound
+type HalvingRun: build/halving.d.ts#HalvingRun
+type HalvingSchedule: build/halving.d.ts#HalvingSchedule
+type HalvingStanding: build/halving.d.ts#HalvingStanding
 type Measure: build/rows.d.ts#Measure
 type Objective: build/rows.d.ts#Objective
 type RowStatus: build/rows.d.ts#RowStatus
@@ -47,10 +53,15 @@ forkAttempt: build/attempts.d.ts#forkAttempt
 frontOf: build/sweep.d.ts#frontOf
 greedy: build/greedy.d.ts#greedy
 greedyProblems: build/greedy.d.ts#greedyProblems
+halve: build/halving.d.ts#halve
+halvingProblems: build/halving.d.ts#halvingProblems
 isRead: build/pareto.d.ts#isRead
+liveCounts: build/halving.d.ts#liveCounts
 objectiveProblems: build/rows.d.ts#objectiveProblems
 paretoRanks: build/pareto.d.ts#paretoRanks
+rankCells: build/halving.d.ts#rankCells
 startAttempt: build/attempts.d.ts#startAttempt
+survivalBound: build/halving.d.ts#survivalBound
 sweep: build/sweep.d.ts#sweep
 
 ## Declarations
@@ -208,6 +219,73 @@ export declare function greedy<C extends GreedyCost = number>(options: GreedyOpt
 
 ### build/greedy.d.ts#greedyProblems
 export declare function greedyProblems<C extends GreedyCost = number>(options: GreedyOptions<C>): string[];
+
+### build/halving.d.ts#HalvingCell
+export interface HalvingCell {
+  readonly loss: number;
+  readonly hash?: string | null;
+}
+
+### build/halving.d.ts#HalvingOptions
+export interface HalvingOptions {
+  readonly ids: readonly string[];
+  readonly cell: (id: string, input: number) => HalvingCell;
+  readonly schedule: HalvingSchedule;
+}
+
+### build/halving.d.ts#HalvingRound
+export interface HalvingRound {
+  readonly rung: number;
+  readonly inputs: number;
+  readonly live: number;
+  readonly cells: number;
+}
+
+### build/halving.d.ts#HalvingRun
+export interface HalvingRun {
+  readonly live: readonly HalvingStanding[];
+  readonly drops: readonly HalvingStanding[];
+  readonly rounds: readonly HalvingRound[];
+  readonly cells: number;
+}
+
+### build/halving.d.ts#HalvingSchedule
+export interface HalvingSchedule {
+  readonly rungs: readonly number[];
+  readonly eta: number;
+  readonly keep?: number;
+}
+
+### build/halving.d.ts#HalvingStanding
+export interface HalvingStanding {
+  readonly id: string;
+  readonly rung: number;
+  readonly inputs: number;
+  readonly mean: number;
+  readonly sameAs?: string;
+}
+
+### build/halving.d.ts#halve
+export declare function halve({ ids, cell, schedule }: HalvingOptions): HalvingRun;
+
+### build/halving.d.ts#halvingProblems
+export declare function halvingProblems({ rungs, eta, keep }: HalvingSchedule, inputs?: number): string[];
+
+### build/halving.d.ts#liveCounts
+export declare function liveCounts(n: number, { rungs, eta, keep }: HalvingSchedule): number[];
+
+### build/halving.d.ts#rankCells
+export declare function rankCells(rows: readonly {
+  readonly id: string;
+  readonly cells: readonly HalvingCell[];
+}[]): {
+  readonly id: string;
+  readonly mean: number;
+  readonly sameAs?: string;
+}[];
+
+### build/halving.d.ts#survivalBound
+export declare function survivalBound(n: number, schedule: HalvingSchedule, gap: number): number;
 
 ### build/pareto.d.ts#GOALS
 export declare const GOALS: readonly Goal[];

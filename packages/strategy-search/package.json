@@ -14,7 +14,8 @@
     "genetic-algorithm",
     "nsga-ii",
     "greedy",
-    "knapsack"
+    "knapsack",
+    "successive-halving"
   ],
   "homepage": "https://github.com/mark1russell7/strategy-space/tree/main/packages/strategy-search#readme",
   "bugs": {
