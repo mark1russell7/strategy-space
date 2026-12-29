@@ -6,67 +6,67 @@
 
 ## . (build/index.d.ts): names
 
-type Attempt: build/attempts.d.ts#Attempt
-type AttemptChoice: build/attempts.d.ts#AttemptChoice
-type AttemptResult: build/attempts.d.ts#AttemptResult
-EVOLVE_DEFAULTS: build/evolve.d.ts#EVOLVE_DEFAULTS
-type EvaluationRow: build/rows.d.ts#EvaluationRow
-type EvolveOptions: build/evolve.d.ts#EvolveOptions
-type EvolveRow: build/evolve.d.ts#EvolveRow
-type EvolveRun: build/evolve.d.ts#EvolveRun
-type EvolveSample: build/evolve.d.ts#EvolveSample
-type EvolveStop: build/evolve.d.ts#EvolveStop
-type FrontEntry: build/sweep.d.ts#FrontEntry
-GOALS: build/pareto.d.ts#GOALS
-type Goal: build/pareto.d.ts#Goal
-type GreedyCost: build/greedy.d.ts#GreedyCost
-type GreedyItem: build/greedy.d.ts#GreedyItem
-type GreedyOptions: build/greedy.d.ts#GreedyOptions
-type GreedyPick: build/greedy.d.ts#GreedyPick
-type GreedyRun: build/greedy.d.ts#GreedyRun
-type GreedyStop: build/greedy.d.ts#GreedyStop
-type HalvingCell: build/halving.d.ts#HalvingCell
-type HalvingOptions: build/halving.d.ts#HalvingOptions
-type HalvingRound: build/halving.d.ts#HalvingRound
-type HalvingRun: build/halving.d.ts#HalvingRun
-type HalvingSchedule: build/halving.d.ts#HalvingSchedule
-type HalvingStanding: build/halving.d.ts#HalvingStanding
-type Measure: build/rows.d.ts#Measure
-type Objective: build/rows.d.ts#Objective
-type RowStatus: build/rows.d.ts#RowStatus
-type RunRows: build/sweep.d.ts#RunRows
-STRATEGY_SEARCH_SCHEMA: build/rows.d.ts#STRATEGY_SEARCH_SCHEMA
-type Selection: build/greedy.d.ts#Selection
-type SweepCounts: build/rows.d.ts#SweepCounts
-type SweepOptions: build/sweep.d.ts#SweepOptions
-type SweepRun: build/sweep.d.ts#SweepRun
-type SweepSample: build/sweep.d.ts#SweepSample
-attemptLeaves: build/attempts.d.ts#attemptLeaves
-attemptPath: build/attempts.d.ts#attemptPath
-attemptProblems: build/attempts.d.ts#attemptProblems
-crowdingDistances: build/pareto.d.ts#crowdingDistances
-dominates: build/pareto.d.ts#dominates
-endAttempt: build/attempts.d.ts#endAttempt
-evolve: build/evolve.d.ts#evolve
-evolveProblems: build/evolve.d.ts#evolveProblems
-forkAttempt: build/attempts.d.ts#forkAttempt
-frontOf: build/sweep.d.ts#frontOf
-greedy: build/greedy.d.ts#greedy
-greedyProblems: build/greedy.d.ts#greedyProblems
-halve: build/halving.d.ts#halve
-halvingProblems: build/halving.d.ts#halvingProblems
-isRead: build/pareto.d.ts#isRead
-liveCounts: build/halving.d.ts#liveCounts
-objectiveProblems: build/rows.d.ts#objectiveProblems
-paretoRanks: build/pareto.d.ts#paretoRanks
-rankCells: build/halving.d.ts#rankCells
-startAttempt: build/attempts.d.ts#startAttempt
-survivalBound: build/halving.d.ts#survivalBound
-sweep: build/sweep.d.ts#sweep
+type Attempt: .#Attempt
+type AttemptChoice: .#AttemptChoice
+type AttemptResult: .#AttemptResult
+EVOLVE_DEFAULTS: .#EVOLVE_DEFAULTS
+type EvaluationRow: .#EvaluationRow
+type EvolveOptions: .#EvolveOptions
+type EvolveRow: .#EvolveRow
+type EvolveRun: .#EvolveRun
+type EvolveSample: .#EvolveSample
+type EvolveStop: .#EvolveStop
+type FrontEntry: .#FrontEntry
+GOALS: .#GOALS
+type Goal: .#Goal
+type GreedyCost: .#GreedyCost
+type GreedyItem: .#GreedyItem
+type GreedyOptions: .#GreedyOptions
+type GreedyPick: .#GreedyPick
+type GreedyRun: .#GreedyRun
+type GreedyStop: .#GreedyStop
+type HalvingCell: .#HalvingCell
+type HalvingOptions: .#HalvingOptions
+type HalvingRound: .#HalvingRound
+type HalvingRun: .#HalvingRun
+type HalvingSchedule: .#HalvingSchedule
+type HalvingStanding: .#HalvingStanding
+type Measure: .#Measure
+type Objective: .#Objective
+type RowStatus: .#RowStatus
+type RunRows: .#RunRows
+STRATEGY_SEARCH_SCHEMA: .#STRATEGY_SEARCH_SCHEMA
+type Selection: .#Selection
+type SweepCounts: .#SweepCounts
+type SweepOptions: .#SweepOptions
+type SweepRun: .#SweepRun
+type SweepSample: .#SweepSample
+attemptLeaves: .#attemptLeaves
+attemptPath: .#attemptPath
+attemptProblems: .#attemptProblems
+crowdingDistances: .#crowdingDistances
+dominates: .#dominates
+endAttempt: .#endAttempt
+evolve: .#evolve
+evolveProblems: .#evolveProblems
+forkAttempt: .#forkAttempt
+frontOf: .#frontOf
+greedy: .#greedy
+greedyProblems: .#greedyProblems
+halve: .#halve
+halvingProblems: .#halvingProblems
+isRead: .#isRead
+liveCounts: .#liveCounts
+objectiveProblems: .#objectiveProblems
+paretoRanks: .#paretoRanks
+rankCells: .#rankCells
+startAttempt: .#startAttempt
+survivalBound: .#survivalBound
+sweep: .#sweep
 
 ## Declarations
 
-### build/attempts.d.ts#Attempt
+### .#Attempt
 export interface Attempt {
   readonly id: string;
   readonly parent: string | null;
@@ -77,44 +77,40 @@ export interface Attempt {
   readonly values: Readonly<Record<string, number | null>>;
 }
 
-### build/attempts.d.ts#AttemptChoice
+### .#AttemptChoice
 export interface AttemptChoice {
   readonly strategy: string;
   readonly seed?: number | null;
 }
 
-### build/attempts.d.ts#AttemptResult
+### .#AttemptResult
 export interface AttemptResult {
   readonly state: string;
   readonly values?: Readonly<Record<string, number>>;
 }
 
-### build/attempts.d.ts#attemptLeaves
-export declare function attemptLeaves(attempts: readonly Attempt[]): Attempt[];
-
-### build/attempts.d.ts#attemptPath
-export declare function attemptPath(attempts: readonly Attempt[], id: string): Attempt[];
-
-### build/attempts.d.ts#attemptProblems
-export declare function attemptProblems(attempts: readonly Attempt[]): string[];
-
-### build/attempts.d.ts#endAttempt
-export declare function endAttempt(attempts: readonly Attempt[], id: string, result: AttemptResult): Attempt[];
-
-### build/attempts.d.ts#forkAttempt
-export declare function forkAttempt(attempts: readonly Attempt[], parent: string, choice: AttemptChoice): Attempt[];
-
-### build/attempts.d.ts#startAttempt
-export declare function startAttempt(attempts: readonly Attempt[], choice: AttemptChoice, from?: string | null): Attempt[];
-
-### build/evolve.d.ts#EVOLVE_DEFAULTS
+### .#EVOLVE_DEFAULTS
 export declare const EVOLVE_DEFAULTS: {
   readonly population: 40;
   readonly crossover: 0.9;
   readonly stall: 20;
 };
 
-### build/evolve.d.ts#EvolveOptions
+### .#EvaluationRow
+export interface EvaluationRow {
+  readonly run: string;
+  readonly index: number;
+  readonly config: string;
+  readonly seed: number | null;
+  readonly status: RowStatus;
+  readonly breaks: readonly string[];
+  readonly missing: readonly string[];
+  readonly values: Readonly<Record<string, number | null>>;
+  readonly rank: number | null;
+  readonly front: boolean;
+}
+
+### .#EvolveOptions
 export interface EvolveOptions {
   readonly objectives: readonly Objective[];
   readonly evaluate: (config: StrategyConfig) => Measure;
@@ -127,12 +123,12 @@ export interface EvolveOptions {
   readonly evaluator?: string;
 }
 
-### build/evolve.d.ts#EvolveRow
+### .#EvolveRow
 export interface EvolveRow extends EvaluationRow {
   readonly generation: number;
 }
 
-### build/evolve.d.ts#EvolveRun
+### .#EvolveRun
 export interface EvolveRun {
   readonly schema: typeof STRATEGY_SEARCH_SCHEMA;
   readonly run: string;
@@ -154,29 +150,35 @@ export interface EvolveRun {
   readonly configs: Readonly<Record<string, StrategyConfig>>;
 }
 
-### build/evolve.d.ts#EvolveSample
+### .#EvolveSample
 export type EvolveSample = Omit<SampleOptions, "mode" | "n" | "seed" | "fixed">;
 
-### build/evolve.d.ts#EvolveStop
+### .#EvolveStop
 export type EvolveStop = "budget" | "stall";
 
-### build/evolve.d.ts#evolve
-export declare function evolve(space: StrategySpace, options: EvolveOptions): EvolveRun;
+### .#FrontEntry
+export interface FrontEntry {
+  readonly row: EvaluationRow;
+  readonly config: StrategyConfig;
+}
 
-### build/evolve.d.ts#evolveProblems
-export declare function evolveProblems(options: EvolveOptions): string[];
+### .#GOALS
+export declare const GOALS: readonly Goal[];
 
-### build/greedy.d.ts#GreedyCost
+### .#Goal
+export type Goal = "min" | "max";
+
+### .#GreedyCost
 export type GreedyCost = number | Readonly<Record<string, number>>;
 
-### build/greedy.d.ts#GreedyItem
+### .#GreedyItem
 export interface GreedyItem<C extends GreedyCost = number> {
   readonly id: string;
   readonly cost: C;
   readonly max?: number;
 }
 
-### build/greedy.d.ts#GreedyOptions
+### .#GreedyOptions
 export interface GreedyOptions<C extends GreedyCost = number> {
   readonly items: readonly GreedyItem<C>[];
   readonly budget: C;
@@ -188,7 +190,7 @@ export interface GreedyOptions<C extends GreedyCost = number> {
   readonly tolerance?: number;
 }
 
-### build/greedy.d.ts#GreedyPick
+### .#GreedyPick
 export interface GreedyPick<C extends GreedyCost = number> {
   readonly id: string;
   readonly cost: C;
@@ -196,7 +198,7 @@ export interface GreedyPick<C extends GreedyCost = number> {
   readonly value: readonly number[];
 }
 
-### build/greedy.d.ts#GreedyRun
+### .#GreedyRun
 export interface GreedyRun<C extends GreedyCost = number> {
   readonly method: "greedy" | "single";
   readonly picks: readonly GreedyPick<C>[];
@@ -208,32 +210,23 @@ export interface GreedyRun<C extends GreedyCost = number> {
   readonly evaluations: number;
 }
 
-### build/greedy.d.ts#GreedyStop
+### .#GreedyStop
 export type GreedyStop = "budget" | "units" | "no-gain";
 
-### build/greedy.d.ts#Selection
-export type Selection = Readonly<Record<string, number>>;
-
-### build/greedy.d.ts#greedy
-export declare function greedy<C extends GreedyCost = number>(options: GreedyOptions<C>): GreedyRun<C>;
-
-### build/greedy.d.ts#greedyProblems
-export declare function greedyProblems<C extends GreedyCost = number>(options: GreedyOptions<C>): string[];
-
-### build/halving.d.ts#HalvingCell
+### .#HalvingCell
 export interface HalvingCell {
   readonly loss: number;
   readonly hash?: string | null;
 }
 
-### build/halving.d.ts#HalvingOptions
+### .#HalvingOptions
 export interface HalvingOptions {
   readonly ids: readonly string[];
   readonly cell: (id: string, input: number) => HalvingCell;
   readonly schedule: HalvingSchedule;
 }
 
-### build/halving.d.ts#HalvingRound
+### .#HalvingRound
 export interface HalvingRound {
   readonly rung: number;
   readonly inputs: number;
@@ -241,7 +234,7 @@ export interface HalvingRound {
   readonly cells: number;
 }
 
-### build/halving.d.ts#HalvingRun
+### .#HalvingRun
 export interface HalvingRun {
   readonly live: readonly HalvingStanding[];
   readonly drops: readonly HalvingStanding[];
@@ -249,14 +242,14 @@ export interface HalvingRun {
   readonly cells: number;
 }
 
-### build/halving.d.ts#HalvingSchedule
+### .#HalvingSchedule
 export interface HalvingSchedule {
   readonly rungs: readonly number[];
   readonly eta: number;
   readonly keep?: number;
 }
 
-### build/halving.d.ts#HalvingStanding
+### .#HalvingStanding
 export interface HalvingStanding {
   readonly id: string;
   readonly rung: number;
@@ -265,80 +258,35 @@ export interface HalvingStanding {
   readonly sameAs?: string;
 }
 
-### build/halving.d.ts#halve
-export declare function halve({ ids, cell, schedule }: HalvingOptions): HalvingRun;
-
-### build/halving.d.ts#halvingProblems
-export declare function halvingProblems({ rungs, eta, keep }: HalvingSchedule, inputs?: number): string[];
-
-### build/halving.d.ts#liveCounts
-export declare function liveCounts(n: number, { rungs, eta, keep }: HalvingSchedule): number[];
-
-### build/halving.d.ts#rankCells
-export declare function rankCells(rows: readonly {
-  readonly id: string;
-  readonly cells: readonly HalvingCell[];
-}[]): {
-  readonly id: string;
-  readonly mean: number;
-  readonly sameAs?: string;
-}[];
-
-### build/halving.d.ts#survivalBound
-export declare function survivalBound(n: number, schedule: HalvingSchedule, gap: number): number;
-
-### build/pareto.d.ts#GOALS
-export declare const GOALS: readonly Goal[];
-
-### build/pareto.d.ts#Goal
-export type Goal = "min" | "max";
-
-### build/pareto.d.ts#crowdingDistances
-export declare function crowdingDistances(points: readonly (readonly number[])[]): number[];
-
-### build/pareto.d.ts#dominates
-export declare function dominates(a: readonly number[], b: readonly number[], goals: readonly Goal[]): boolean;
-
-### build/pareto.d.ts#isRead
-export declare const isRead: (point: readonly number[]) => boolean;
-
-### build/pareto.d.ts#paretoRanks
-export declare function paretoRanks(points: readonly (readonly number[])[], goals: readonly Goal[]): (number | null)[];
-
-### build/rows.d.ts#EvaluationRow
-export interface EvaluationRow {
-  readonly run: string;
-  readonly index: number;
-  readonly config: string;
-  readonly seed: number | null;
-  readonly status: RowStatus;
-  readonly breaks: readonly string[];
-  readonly missing: readonly string[];
-  readonly values: Readonly<Record<string, number | null>>;
-  readonly rank: number | null;
-  readonly front: boolean;
-}
-
-### build/rows.d.ts#Measure
+### .#Measure
 export interface Measure {
   readonly breaks: readonly string[];
   readonly values: Readonly<Record<string, number>>;
 }
 
-### build/rows.d.ts#Objective
+### .#Objective
 export interface Objective {
   readonly name: string;
   readonly goal: Goal;
   readonly unit?: string;
 }
 
-### build/rows.d.ts#RowStatus
+### .#RowStatus
 export type RowStatus = "feasible" | "breaks" | "unread";
 
-### build/rows.d.ts#STRATEGY_SEARCH_SCHEMA
+### .#RunRows
+export interface RunRows {
+  readonly rows: readonly EvaluationRow[];
+  readonly configs: Readonly<Record<string, StrategyConfig>>;
+}
+
+### .#STRATEGY_SEARCH_SCHEMA
 export declare const STRATEGY_SEARCH_SCHEMA = "strategy-search/1";
 
-### build/rows.d.ts#SweepCounts
+### .#Selection
+export type Selection = Readonly<Record<string, number>>;
+
+### .#SweepCounts
 export interface SweepCounts {
   readonly feasible: number;
   readonly breaks: number;
@@ -346,22 +294,7 @@ export interface SweepCounts {
   readonly front: number;
 }
 
-### build/rows.d.ts#objectiveProblems
-export declare function objectiveProblems(objectives: readonly Objective[]): string[];
-
-### build/sweep.d.ts#FrontEntry
-export interface FrontEntry {
-  readonly row: EvaluationRow;
-  readonly config: StrategyConfig;
-}
-
-### build/sweep.d.ts#RunRows
-export interface RunRows {
-  readonly rows: readonly EvaluationRow[];
-  readonly configs: Readonly<Record<string, StrategyConfig>>;
-}
-
-### build/sweep.d.ts#SweepOptions
+### .#SweepOptions
 export interface SweepOptions {
   readonly objectives: readonly Objective[];
   readonly evaluate: (config: StrategyConfig) => Measure;
@@ -369,7 +302,7 @@ export interface SweepOptions {
   readonly evaluator?: string;
 }
 
-### build/sweep.d.ts#SweepRun
+### .#SweepRun
 export interface SweepRun {
   readonly schema: typeof STRATEGY_SEARCH_SCHEMA;
   readonly run: string;
@@ -386,13 +319,80 @@ export interface SweepRun {
   readonly configs: Readonly<Record<string, StrategyConfig>>;
 }
 
-### build/sweep.d.ts#SweepSample
+### .#SweepSample
 export type SweepSample = Omit<SampleOptions, "seed"> & {
   readonly seed: number | string;
 };
 
-### build/sweep.d.ts#frontOf
+### .#attemptLeaves
+export declare function attemptLeaves(attempts: readonly Attempt[]): Attempt[];
+
+### .#attemptPath
+export declare function attemptPath(attempts: readonly Attempt[], id: string): Attempt[];
+
+### .#attemptProblems
+export declare function attemptProblems(attempts: readonly Attempt[]): string[];
+
+### .#crowdingDistances
+export declare function crowdingDistances(points: readonly (readonly number[])[]): number[];
+
+### .#dominates
+export declare function dominates(a: readonly number[], b: readonly number[], goals: readonly Goal[]): boolean;
+
+### .#endAttempt
+export declare function endAttempt(attempts: readonly Attempt[], id: string, result: AttemptResult): Attempt[];
+
+### .#evolve
+export declare function evolve(space: StrategySpace, options: EvolveOptions): EvolveRun;
+
+### .#evolveProblems
+export declare function evolveProblems(options: EvolveOptions): string[];
+
+### .#forkAttempt
+export declare function forkAttempt(attempts: readonly Attempt[], parent: string, choice: AttemptChoice): Attempt[];
+
+### .#frontOf
 export declare function frontOf(run: RunRows): FrontEntry[];
 
-### build/sweep.d.ts#sweep
+### .#greedy
+export declare function greedy<C extends GreedyCost = number>(options: GreedyOptions<C>): GreedyRun<C>;
+
+### .#greedyProblems
+export declare function greedyProblems<C extends GreedyCost = number>(options: GreedyOptions<C>): string[];
+
+### .#halve
+export declare function halve({ ids, cell, schedule }: HalvingOptions): HalvingRun;
+
+### .#halvingProblems
+export declare function halvingProblems({ rungs, eta, keep }: HalvingSchedule, inputs?: number): string[];
+
+### .#isRead
+export declare const isRead: (point: readonly number[]) => boolean;
+
+### .#liveCounts
+export declare function liveCounts(n: number, { rungs, eta, keep }: HalvingSchedule): number[];
+
+### .#objectiveProblems
+export declare function objectiveProblems(objectives: readonly Objective[]): string[];
+
+### .#paretoRanks
+export declare function paretoRanks(points: readonly (readonly number[])[], goals: readonly Goal[]): (number | null)[];
+
+### .#rankCells
+export declare function rankCells(rows: readonly {
+  readonly id: string;
+  readonly cells: readonly HalvingCell[];
+}[]): {
+  readonly id: string;
+  readonly mean: number;
+  readonly sameAs?: string;
+}[];
+
+### .#startAttempt
+export declare function startAttempt(attempts: readonly Attempt[], choice: AttemptChoice, from?: string | null): Attempt[];
+
+### .#survivalBound
+export declare function survivalBound(n: number, schedule: HalvingSchedule, gap: number): number;
+
+### .#sweep
 export declare function sweep(space: StrategySpace, options: SweepOptions): SweepRun;
