@@ -22,6 +22,6 @@ concurrency:
 
 jobs:
   lockfile:
-    uses: mark1russell7/template/.github/workflows/reusable-lockfile.yml@979c660d33ffb06dfe73e2164d3db4e96887b8ee # main
+    uses: mark1russell7/template/.github/workflows/reusable-lockfile.yml@c9c1fe42cc9215af8c0abde1e694ebaa9c2f0c9f # main
     permissions:
       contents: read
